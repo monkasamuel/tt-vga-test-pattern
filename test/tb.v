@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // Top module of this project:
-  tt_um_monkasamuel_vga_test_pattern user_project (
+  tt_um_monkasamuel_video_probe_max user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
