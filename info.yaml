@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "VGA Test Pattern"      # Project title
+  title:        "Video Probe Max"      # Project title
   author:       "Rooney"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Four selectable animated VGA test patterns for the Tiny VGA PMOD"      # One line description of what your project does
+  description:  "PC-to-OLED video, VGA logic probe, frequency meter with UART logging, signal generator and audio probe"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -11,7 +11,7 @@ project:
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_monkasamuel_vga_test_pattern"
+  top_module:  "tt_um_monkasamuel_video_probe_max"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
@@ -23,14 +23,14 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "Pattern select bit 0"
-  ui[1]: "Pattern select bit 1"
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "VGA mode bit 0"
+  ui[1]: "VGA mode bit 1"
+  ui[2]: "UART speed (0=1M, 1=115200)"
+  ui[3]: "UART RX"
+  ui[4]: "Generator freq bit 0"
+  ui[5]: "Generator freq bit 1"
+  ui[6]: "Probe CH0 / freq input"
+  ui[7]: "Probe CH1"
 
   # Outputs
   uo[0]: "R1"
@@ -43,14 +43,14 @@ pinout:
   uo[7]: "HSYNC"
 
   # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  uio[0]: "OLED CS"
+  uio[1]: "OLED MOSI"
+  uio[2]: "UART TX (frequency reports)"
+  uio[3]: "OLED SCK"
+  uio[4]: "OLED D/C"
+  uio[5]: "OLED RES"
+  uio[6]: "Signal generator out"
+  uio[7]: "Audio probe out"
 
 # Do not change!
 yaml_version: 6
